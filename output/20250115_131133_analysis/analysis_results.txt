@@ -1,0 +1,14 @@
+Analysis Results for photo_20250102_125750.jpg
+Timestamp: 20250115_131133
+Image dimensions: 640x480
+Total valid area pixels: 1337
+Undercut pixels: 103
+Overcut pixels: 619
+Total error pixels: 722
+Total error mm2: 96.93421129304818
+Accuracy: 0.46
+
+Radial Analysis Results:
+Maximum deviation: 2.77 mm
+Mean deviation: 0.68 mm
+Standard deviation: 0.74 mm

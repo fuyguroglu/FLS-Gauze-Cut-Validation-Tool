@@ -1,0 +1,14 @@
+Analysis Results for photo_20250102_130139.jpg
+Timestamp: 20250113_153557
+Image dimensions: 640x480
+Total valid area pixels: 1337
+Undercut pixels: 744
+Overcut pixels: 699
+Total error pixels: 1443
+Total error mm2: 193.73416467571818
+Accuracy: -0.08
+
+Radial Analysis Results:
+Maximum deviation: 4.92 mm
+Mean deviation: 1.13 mm
+Standard deviation: 1.66 mm

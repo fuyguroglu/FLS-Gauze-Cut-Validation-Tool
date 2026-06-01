@@ -1,0 +1,9 @@
+Detection Results for captured_photo_3.jpg
+==================================================
+Total detections: 1
+
+Detection 1:
+  Class: center
+  Confidence: 0.37
+  Bounding Box: (332, 250) to (343, 260)
+

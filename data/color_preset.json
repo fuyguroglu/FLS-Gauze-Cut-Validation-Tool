@@ -1,0 +1,63 @@
+{
+    "created_date": "2024-12-17 13:19:51",
+    "colors": [
+        {
+            "rgb": [
+                198,
+                219,
+                236
+            ],
+            "tolerance": 4.497058823529412
+        },
+        {
+            "rgb": [
+                224,
+                251,
+                255
+            ],
+            "tolerance": 9.773529411764706
+        },
+        {
+            "rgb": [
+                119,
+                141,
+                217
+            ],
+            "tolerance": 30.0
+        },
+        {
+            "rgb": [
+                60,
+                78,
+                160
+            ],
+            "tolerance": 30.0
+        },
+        {
+            "rgb": [
+                189,
+                232,
+                248
+            ],
+            "tolerance": 5.0
+        },
+        {
+            "rgb": [
+                177,
+                210,
+                245
+            ],
+            "tolerance": 5.0
+        }
+    ],
+    "morphological_operations": [
+        {
+            "operation_type": "close",
+            "kernel_size": 3
+        },
+        {
+            "operation_type": "open",
+            "kernel_size": 3
+        }
+    ]
+}

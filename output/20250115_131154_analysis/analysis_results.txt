@@ -1,0 +1,14 @@
+Analysis Results for photo_20250102_130123.jpg
+Timestamp: 20250115_131154
+Image dimensions: 640x480
+Total valid area pixels: 1337
+Undercut pixels: 897
+Overcut pixels: 1576
+Total error pixels: 2473
+Total error mm2: 332.01981236524676
+Accuracy: -0.85
+
+Radial Analysis Results:
+Maximum deviation: 6.03 mm
+Mean deviation: 2.12 mm
+Standard deviation: 2.54 mm

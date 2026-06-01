@@ -1,0 +1,13 @@
+train: C:\\Users\\billy\\Desktop\\pattern_yolo\\640p\\yolo11n_640p\\detection\\data2\\train//images
+val: C:\\Users\\billy\\Desktop\\pattern_yolo\\640p\\yolo11n_640p\\detection\\data2\\valid\\images
+
+
+nc: 1
+names: ['center']
+
+roboflow:
+  workspace: williamhoy
+  project: center-of-circle
+  version: 8
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/williamhoy/center-of-circle/dataset/8

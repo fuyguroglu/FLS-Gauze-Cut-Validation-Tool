@@ -1,0 +1,14 @@
+Analysis Results for photo_20250102_130001.jpg
+Timestamp: 20250320_164857
+Image dimensions: 640x480
+Total valid area pixels: 1337
+Undercut pixels: 0
+Overcut pixels: 5744
+Total error pixels: 5744
+Total error mm2: 771.1774372122836
+Accuracy: -3.30
+
+Radial Analysis Results:
+Maximum deviation: 8.76 mm
+Mean deviation: 4.70 mm
+Standard deviation: 1.27 mm

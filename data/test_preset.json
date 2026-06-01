@@ -1,0 +1,39 @@
+{
+    "created_date": "2024-12-17 17:02:15",
+    "colors": [
+        {
+            "rgb": [
+                228,
+                253,
+                255
+            ],
+            "tolerance": 10.213235294117647
+        },
+        {
+            "rgb": [
+                68,
+                82,
+                147
+            ],
+            "tolerance": 30.0
+        },
+        {
+            "rgb": [
+                188,
+                225,
+                251
+            ],
+            "tolerance": 12.851470588235292
+        }
+    ],
+    "morphological_operations": [
+        {
+            "operation_type": "close",
+            "kernel_size": 3
+        },
+        {
+            "operation_type": "open",
+            "kernel_size": 3
+        }
+    ]
+}

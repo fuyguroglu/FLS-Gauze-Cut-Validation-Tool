@@ -1,0 +1,21 @@
+Sample,Mask_Undercuts,Mask_Overcuts,Seg_Undercuts,Seg_Overcuts,Abs_Error,XOR_Difference
+1,165,126,98,189,130,451
+2,50,151,5,251,145,338
+3,66,139,27,208,108,406
+4,126,125,58,191,134,428
+5,95,166,69,206,66,428
+6,189,91,136,166,128,377
+7,120,122,80,243,161,387
+8,43,115,5,211,134,445
+9,109,105,62,203,145,412
+10,47,207,29,294,105,365
+
+Metric,Value
+MAE (pixels),125.6
+MAE (mm²),16.862793543499794
+MAPE (% of mask area),9.394166043380704
+MAPE (% of analysis mask),53.288078065337295
+
+XOR Analysis
+Mean XOR Difference (pixels),403.7
+Mean XOR Difference (mm²),54.19991841967251
