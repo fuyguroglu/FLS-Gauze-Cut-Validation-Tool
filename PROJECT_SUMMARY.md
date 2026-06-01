@@ -6,6 +6,21 @@
 
 This project provides an automated quality control system for medical gauze manufacturing. Using state-of-the-art YOLOv11 computer vision models, it validates the accuracy of circular cuts in gauze pieces against predefined quality standards.
 
+### Research Foundation
+
+This implementation is based on peer-reviewed research published in *Surgery* (2025):
+
+**"Automated assessment of laparoscopic pattern cutting skills using computer vision and deep learning"**
+
+The research achieved:
+- 98.32% accuracy on synthetic test samples
+- 34.7 mm² mean absolute error
+- Automated assessment for Fundamentals of Laparoscopic Surgery (FLS)
+
+**Paper**: [Surgery Journal](https://www.surgjournal.com/article/S0039-6060(25)00392-7/abstract)
+
+See [CITATION.md](CITATION.md) for full citation details.
+
 ---
 
 ## What This Project Does
@@ -55,6 +70,12 @@ This project provides an automated quality control system for medical gauze manu
 ---
 
 ## Use Cases
+
+### Surgical Training & Assessment
+- **FLS Pattern Cutting Evaluation**: Automated scoring for laparoscopic surgery training
+- **Objective Skills Assessment**: Standardized, reproducible performance metrics
+- **Training Feedback**: Real-time feedback for surgical residents
+- **Competency Certification**: Data-driven validation of surgical skills
 
 ### Quality Control in Manufacturing
 - Real-time validation of gauze cutting machines

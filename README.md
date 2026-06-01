@@ -6,6 +6,22 @@ A computer vision-based quality control system for validating circular cuts in m
 
 This tool provides automated validation of gauze cutting accuracy by comparing actual cuts against predefined quality standards. It uses deep learning-based segmentation to detect and analyze circular cuts, measuring deviations from ideal cutting zones.
 
+## Research Background
+
+This project implements the methodology described in the research paper:
+
+**"Automated assessment of laparoscopic pattern cutting skills using computer vision and deep learning"**
+Published in *Surgery* (2025)
+[View Paper](https://www.surgjournal.com/article/S0039-6060(25)00392-7/abstract)
+
+The research demonstrates:
+- **98.32% accuracy** on synthetic test samples
+- **Mean absolute error of 34.7 mm²** in cutting assessment
+- YOLO-based deep learning model for specimen segmentation
+- Automated, objective assessment replacing manual measurement
+
+This implementation provides a practical, deployable system based on the peer-reviewed research, enabling standardized surgical skills evaluation for Fundamentals of Laparoscopic Surgery (FLS) pattern cutting tasks.
+
 ## Features
 
 - **YOLO-Based Segmentation**: Uses YOLOv11 models for precise gauze detection and segmentation
@@ -234,12 +250,21 @@ Samples background from four corner regions to create realistic synthetic cuts w
 
 This project is provided as-is for educational and research purposes.
 
+## Author
+
+**Fuat Uyguroglu**
+Cyprus International University
+
 ## Acknowledgments
 
 - YOLOv11 by Ultralytics
 - OpenCV community
-- Medical gauze manufacturing quality control research
+- Original research: "Automated assessment of laparoscopic pattern cutting skills using computer vision and deep learning" (Surgery, 2025)
+
+## Citation
+
+If you use this software in your research, please see [CITATION.md](CITATION.md) for citation information.
 
 ## Contact
 
-For questions, issues, or contributions, please refer to the project repository.
+For questions, issues, or contributions, please open an issue on the [GitHub repository](https://github.com/fuyguroglu/FLS-Gauze-Cut-Validation-Tool).
